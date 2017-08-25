@@ -1,4 +1,4 @@
-Welcome to the aqi-calculator wiki!
+#Welcome to the AQI Calculator wiki!
 
 
-    console.log
+
